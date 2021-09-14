@@ -14,7 +14,6 @@
 |11| A user should be able to scroll through their content stream| Paramount| This is the point of the app. It would have an algorithm in the same vein Tik Tok's, but displays posts similar to ones the user has made|
 |12| A user should be able to make a bug repot| High| |
 |13| A user should be able to report a post| High| |
-
 |14| A user should be able to unfollow previously followed users| High| |
 |15| A user should be able to report a comment| High| |
 |16| A user should be able to report another user| High| |
